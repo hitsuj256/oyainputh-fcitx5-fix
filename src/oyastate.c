@@ -208,7 +208,6 @@ KEYMAP_INFO oyakanaS_TableRomajiDefault[] = {
 
 // Z 配列定義
 KEYMAP_INFO oyakanaZ_TableRomajiDefault[] = {
-	{KEY_W, MOJI_DHU},
 	{KEY_E, MOJI_THU},
 	{KEY_U, MOJI_HYU},
 	{KEY_I, MOJI_KYU},
@@ -249,7 +248,6 @@ KEYMAP_INFO oyakanaH_TableRomajiDefault[] = {
 KEYMAP_INFO oyakanaCOM_TableRomajiDefault[] = {
 	{KEY_A, MOJI_XWA},
 	{KEY_D, MOJI_WA},
-	{KEY_W, MOJI_DHI},
 	{KEY_E, MOJI_THI},
 	{KEY_F, MOJI_WI},
 	{KEY_C, MOJI_FI},
